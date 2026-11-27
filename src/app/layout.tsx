@@ -155,6 +155,20 @@ export default function RootLayout({
   return (
     <html lang="en">
       <Heade />
+      {/* Google Tag Manager */}
+      <Script
+        id="gtm-src"
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-K2QXQV67"
+        strategy="beforeInteractive"
+        async
+      />
+      <Script id="gtm-init" strategy="beforeInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        `}
+      </Script>
       <body
         suppressHydrationWarning
         id="body"
