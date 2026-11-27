@@ -169,6 +169,13 @@ export default function RootLayout({
           gtag('js', new Date());
         `}
       </Script>
+      {/* Google Tag Manager (second container) */}
+      <Script
+        id="gtm-src-2"
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-N429T49C"
+        strategy="beforeInteractive"
+        async
+      />
       <body
         suppressHydrationWarning
         id="body"
