@@ -75,6 +75,14 @@ const Header = () => {
 
                     <li
                       className={`tt-submenu-wrap ${
+                        pathname.startsWith("/blog") ? "active" : ""
+                      }`}
+                    >
+                      <Link href="/blog">Blog</Link>
+                    </li>
+
+                    <li
+                      className={`tt-submenu-wrap ${
                         pathname === "/contact" ? "active" : ""
                       }`}
                     >
