@@ -124,7 +124,7 @@ const Hero = () => {
         <ul>
           <li>
             <a
-              href="https://www.instagram.com/elegant.academy_?igsh=aDJ2NGRwOGE3ZXJm"
+              href="https://instagram.com/delta_international_institute?igshid=YmMyMTA2M2Y="
               className="tt-magnetic-item"
               target="_blank"
               rel="noopener noreferrer"
@@ -159,7 +159,7 @@ const Hero = () => {
           </li>
           <li>
             <a
-              href="https://www.linkedin.com/company/elegant-trading-academy/posts/?feedView=all" // example: https://wa.me/1234567890
+              href="https://www.linkedin.com/company/delta-international-academy/"
               className="tt-magnetic-item"
               target="_blank"
               rel="noopener noreferrer"

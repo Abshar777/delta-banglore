@@ -8,9 +8,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/contact",
   },
-  title: "Contact | Delta International Trading",
+  title: "Contact Delta Trading Academy – Residency Road, Bangalore",
   description:
-    "Got questions about the markets or our programs? Reach out to us and let's elevate your trading journey together!",
+      "Visit Delta Trading Academy at Prestige Towers, Residency Road, near MG Road metro. Call or WhatsApp +91 91872 36407 for timings, directions and a free demo.",
   keywords: [
     "trading academy",
     "trading academy bangalore",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
     "Delta International trading academy bangalore",
   ],
   openGraph: {
-    title: "Contact | Delta International Trading",
+    title: "Contact Delta Trading Academy – Residency Road, Bangalore",
     description:
-      "Got questions about the markets or our programs? Reach out to us and let's elevate your trading journey together!",
+      "Visit Delta Trading Academy at Prestige Towers, Residency Road, near MG Road metro. Call or WhatsApp +91 91872 36407 for timings, directions and a free demo.",
     images: ["/images/logo.png"],
   },
 };

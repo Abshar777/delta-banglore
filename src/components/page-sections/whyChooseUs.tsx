@@ -33,7 +33,7 @@ const WhyChoosUs = () => {
               href="/contact"
               className="tt-btn tt-btn-outline margin-top-40 tt-magnetic-item tt-anim-fadeinup"
             >
-              <span data-hover="Enroll Now">Enroll Now</span>
+              <span data-hover="Book a free demo">Book a free demo</span>
             </Link>
           </div>
         </div>

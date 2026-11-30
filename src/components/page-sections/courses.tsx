@@ -110,7 +110,7 @@ const CourseSection: React.FC = () => {
                       href="/contact"
                       className="tt-btn tt-btn-outline tt-magnetic-item"
                     >
-                      <span data-hover="Let’s Connect!">Let’s Connect!</span>
+                      <span data-hover="Book a free demo">Book a free demo</span>
                     </a>
                   </div>
                 </div>

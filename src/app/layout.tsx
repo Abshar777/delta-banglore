@@ -29,8 +29,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  title: "Delta International Institute",
-  description: "Delta International Institute offers expert-led Forex, Crypto and Market courses with transparent fees and global mentors. Start learning online or offline today. Delta is a leading trading institution from Dubai and a Guinness World Record holder. Now launching in Bangalore, with complimentary course access for the first 49 students.",
+  title: "Trading Academy in Bangalore – Forex & Crypto | Delta",
+  description:
+      "Delta Trading Academy Bangalore: forex, crypto & stock market courses with live mentorship. Offline at Residency Road + online. Book a free demo.",
   keywords: [
     "trading academy",
     "trading academy bangalore",
@@ -45,9 +46,9 @@ export const metadata: Metadata = {
     "Delta trading academy bangalore",
   ],
   openGraph: {
-    title: "Delta Trading",
+    title: "Trading Academy in Bangalore – Forex & Crypto | Delta",
     description:
-      "Bangalore’s Trusted Trading Hub Delta Trading Academy helps you master the art of trading ,At Elegant Trading Academy, we are a team of passionate financial educators and market professionals committed to helping individuals and professionals excel in the world of trading. From mastering charts to launching your own brokerage, our academy is your one-stop destination to learn, practice, and grow.",
+      "Delta Trading Academy Bangalore: forex, crypto & stock market courses with live mentorship. Offline at Residency Road + online. Book a free demo.",
     images: ["/logo-min.png"],
   },
 };

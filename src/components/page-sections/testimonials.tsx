@@ -17,7 +17,7 @@ const Testimonials = () => {
                   style={{ cursor: "pointer" }}
                   onClick={() => {
                     router.push(
-                      "https://www.google.com/search?q=Elegant+-+Trading+-+Academy+reviews&rlz=1C1ONGR_enIN1115IN1116&oq=Elegant+-+Trading+-+Academy+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDcwOTlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#lrd=0x3bae11bf3662d24b:0x7fb02d3df55bb5f9,1,,,,",
+                      "https://www.google.com/search?q=Delta+International+Institute+Bangalore+reviews#lrd=0x3bae11bf3662d24b:0x7fb02d3df55bb5f9,1,,,,",
                     );
                   }}
                   className="tt-heading tt-heading-xxlg"
@@ -53,7 +53,7 @@ const Testimonials = () => {
                         style={{ cursor: "pointer" }}
                         onClick={() => {
                           router.push(
-                            "https://www.google.com/search?q=Elegant+-+Trading+-+Academy+reviews&rlz=1C1ONGR_enIN1115IN1116&oq=Elegant+-+Trading+-+Academy+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDcwOTlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#lrd=0x3bae11bf3662d24b:0x7fb02d3df55bb5f9,1,,,,",
+                            "https://www.google.com/search?q=Delta+International+Institute+Bangalore+reviews#lrd=0x3bae11bf3662d24b:0x7fb02d3df55bb5f9,1,,,,",
                           );
                         }}
                         className="tt-stte-card cursor-alter"

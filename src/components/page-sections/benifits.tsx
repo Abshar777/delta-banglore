@@ -26,7 +26,7 @@ const Benifits = () => {
                       href="/contact"
                       className="tt-btn tt-btn-outline tt-magnetic-item"
                     >
-                      <span data-hover="Enroll Now">Enroll Now</span>
+                      <span data-hover="Book a free demo">Book a free demo</span>
                     </a>
                   </div>
                 </div>

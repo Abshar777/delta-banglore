@@ -8,15 +8,17 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/gallery",
   },
-  title: "Gallery | Delta International Trading",
-  description: "We are a team of experienced traders and analysts who are dedicated to helping you achieve your trading goals.",
+  title: "Photos – Delta Trading Academy Bangalore Classes & Events",
+  description:
+      "Photos of Delta Trading Academy Bangalore: our Residency Road classroom, live trading sessions, seminars, the Guinness World Record and student certificates.",
   keywords: [
     "trading academy",
     "trading academy bangalore",
   ],
   openGraph: {
-    title: "Gallery | Delta International Trading",
-    description: "We are a team of experienced traders and analysts who are dedicated to helping you achieve your trading goals.",
+    title: "Photos – Delta Trading Academy Bangalore Classes & Events",
+    description:
+      "Photos of Delta Trading Academy Bangalore: our Residency Road classroom, live trading sessions, seminars, the Guinness World Record and student certificates.",
     images: ["/images/logo.png"],
   },
 };

@@ -13,9 +13,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/about",
   },
-  title: "About Us | Delta International Trading",
+  title: "About Delta International Institute Bangalore | Delta",
   description:
-    "At Delta International Institute, we are a team of passionate financial educators and market professionals committed to helping individuals excel in the world of trading. From mastering charts to launching your own brokerage, our institute is your one-stop destination to learn, practice, and grow.",
+      "Delta International Institute is a Dubai-based trading academy and Guinness World Record holder, now teaching forex & crypto trading in Bangalore.",
   keywords: [
     "trading academy",
     "trading academy bangalore",
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
     "Delta International trading academy bangalore",
   ],
   openGraph: {
-    title: "About Us | Delta International Trading",
+    title: "About Delta International Institute Bangalore | Delta",
     description:
-      "At Delta International Institute, we are a team of passionate financial educators and market professionals committed to helping individuals excel in the world of trading. From mastering charts to launching your own brokerage, our institute is your one-stop destination to learn, practice, and grow.",
+      "Delta International Institute is a Dubai-based trading academy and Guinness World Record holder, now teaching forex & crypto trading in Bangalore.",
     images: ["/images/logo.png"],
   },
 };

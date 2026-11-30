@@ -162,10 +162,23 @@ const Footer = () => {
                 </li>
                 <li>
                   <div className="tt-footer-copyright md:ml-5">
-                    Delta International Institute &copy; 2025 All Rights Reserved
+                    Delta International Institute &copy; 2026 All Rights Reserved
                   </div>
                 </li>
               </ul>
+              <p
+                className="tt-footer-disclaimer"
+                style={{ fontSize: "12px", opacity: 0.6, marginTop: "20px", lineHeight: 1.6 }}
+              >
+                Risk disclaimer: Delta International Institute provides trading
+                education only. We do not provide investment advice, tips,
+                signals or trading services, and we are not a SEBI-registered
+                investment adviser or research analyst. Trading in forex,
+                crypto, stocks and derivatives carries a high risk of loss and
+                is not suitable for everyone. Indian residents must trade only
+                through permitted products and SEBI-registered brokers on
+                recognised exchanges.
+              </p>
             </div>
           </div>
         </div>
